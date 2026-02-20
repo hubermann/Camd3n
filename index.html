@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camden Lock | Online Language Learning</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            logo: ['Nunito', 'sans-serif'],
+            universal: ['"Universal Serif"', 'Cambria', 'Georgia', 'serif'],
+            serif: ['Cambria', 'Georgia', 'serif'],
+            sans: ['Nunito', 'sans-serif'],
+          },
+          colors: {
+            camden: {
+              turquoise: '#7CE5E5',
+              green: '#3AB870',
+              yellow: '#FFDE59',
+              red: '#F93E2B',
+              beige: '#E2CFC4',
+              cream: '#F7ECEB',
+              darkgreen: '#1F8462',
+              gold: '#FFBF1F',
+              lavender: '#D0CEE1',
+              charcoal: '#2D2D2D',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    details summary::-webkit-details-marker { display: none; }
+    details summary::marker { display: none; }
+  </style>
+</head>
+<body class="font-sans text-camden-charcoal bg-camden-cream antialiased">
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-camden-cream/95 backdrop-blur-sm border-b border-camden-beige">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="font-logo text-xl font-semibold text-camden-darkgreen">Camden Lock</a>
+      <ul class="flex flex-wrap gap-4 md:gap-6 text-sm font-medium justify-center md:justify-end">
+        <li><a href="#about" class="hover:text-camden-darkgreen transition">About us</a></li>
+        <li><a href="#courses" class="hover:text-camden-darkgreen transition">Courses</a></li>
+        <li><a href="#team" class="hover:text-camden-darkgreen transition">Team</a></li>
+        <li><a href="#contact" class="hover:text-camden-darkgreen transition">Contact us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="min-h-screen flex items-center justify-center pt-20 px-6 bg-[#F7ECEB]">
+    <div class="text-center max-w-3xl">
+      <h1 class="font-universal text-5xl md:text-6xl lg:text-7xl font-normal text-camden-darkgreen mb-6">
+        Camden Lock
+      </h1>
+      <p class="text-xl md:text-2xl text-camden-charcoal/80 mb-4 font-serif">
+        Online Language Learning
+      </p>
+      <p class="text-lg text-camden-charcoal/70 mb-10">
+        Aprende Inglés con clases que van más allá de lo convencional
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#about" class="inline-block px-8 py-3 bg-camden-green text-white font-medium rounded-lg hover:bg-camden-darkgreen transition">
+          Conocenos
+        </a>
+        <a href="#formulario" class="inline-block px-8 py-3 border-2 border-camden-darkgreen text-camden-darkgreen font-medium rounded-lg hover:bg-camden-darkgreen hover:text-white transition">
+          Escribinos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="py-24 px-6 bg-[#1F8462]">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-serif text-3xl md:text-4xl text-white mb-16 text-center">About us</h2>
+      <div class="grid md:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div class="space-y-6">
+          <p class="text-lg leading-relaxed text-white/95">
+            Somos <strong class="text-white">Camden Lock Online Language Learning</strong> y te proponemos aprender Inglés con clases que van más allá de lo convencional.
+          </p>
+          <p class="text-lg leading-relaxed text-white/95">
+            Inspiradas en el estilo icónico de uno de los lugares con más personalidad del mundo, por su historia, variedad artística y su convivencia multicultural, nos embarcamos en este proyecto.
+          </p>
+          <p class="text-lg leading-relaxed text-white/95">
+            Nuestro principal objetivo es hacer que el aprendizaje del idioma sea una experiencia que rompa con lo tradicional, convirtiéndose en un puente que nos acerque a nuevas culturas y poder experimentarlo de forma real.
+          </p>
+          <p class="text-lg leading-relaxed font-medium text-[#FFDE59]">
+            Te invitamos a ser parte de una forma innovadora de aprender Inglés.
+          </p>
+        </div>
+        <div class="bg-white/10 rounded-2xl aspect-[4/3] flex items-center justify-center">
+          <span class="text-white/30 font-logo text-6xl font-bold">CL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses" class="py-24 px-6 bg-[#F7ECEB]">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-serif text-3xl md:text-4xl text-camden-darkgreen mb-6 text-center">Courses</h2>
+      <p class="text-center text-camden-charcoal/80 mb-16 max-w-2xl mx-auto">
+        Clases individuales y grupales <strong>ONLINE</strong> para adolescentes y adultos
+      </p>
+
+      <!-- Cursos de Inglés -->
+      <h3 class="font-serif text-2xl text-camden-darkgreen mb-8">Cursos de Inglés</h3>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <details class="group p-5 rounded-xl bg-camden-cream border border-camden-beige hover:border-camden-darkgreen/40 transition cursor-pointer [&>summary]:list-none">
+          <summary class="font-semibold text-camden-darkgreen flex items-center justify-between gap-2">
+            <span>General English (todos los niveles)</span>
+            <span class="text-camden-darkgreen transition group-open:rotate-180">▾</span>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-camden-beige text-sm text-camden-charcoal/80 leading-relaxed">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+        </details>
+        <details class="group p-5 rounded-xl bg-camden-cream border border-camden-beige hover:border-camden-darkgreen/40 transition cursor-pointer [&>summary]:list-none">
+          <summary class="font-semibold text-camden-darkgreen flex items-center justify-between gap-2">
+            <span>English for Specific Purpose</span>
+            <span class="text-camden-darkgreen transition group-open:rotate-180">▾</span>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-camden-beige text-sm text-camden-charcoal/80 leading-relaxed">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+          </p>
+        </details>
+        <details class="group p-5 rounded-xl bg-camden-cream border border-camden-beige hover:border-camden-darkgreen/40 transition cursor-pointer [&>summary]:list-none">
+          <summary class="font-semibold text-camden-darkgreen flex items-center justify-between gap-2">
+            <span>Speaking / Conversación</span>
+            <span class="text-camden-darkgreen transition group-open:rotate-180">▾</span>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-camden-beige text-sm text-camden-charcoal/80 leading-relaxed">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse.
+          </p>
+        </details>
+        <details class="group p-5 rounded-xl bg-camden-cream border border-camden-beige hover:border-camden-darkgreen/40 transition cursor-pointer [&>summary]:list-none">
+          <summary class="font-semibold text-camden-darkgreen flex items-center justify-between gap-2">
+            <span>Preparación para Exámenes Internacionales</span>
+            <span class="text-camden-darkgreen transition group-open:rotate-180">▾</span>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-camden-beige text-sm text-camden-charcoal/80 leading-relaxed">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia.
+          </p>
+        </details>
+        <details class="group p-5 rounded-xl bg-camden-cream border border-camden-beige hover:border-camden-darkgreen/40 transition cursor-pointer [&>summary]:list-none">
+          <summary class="font-semibold text-camden-darkgreen flex items-center justify-between gap-2">
+            <span>Ingresos a Escuelas Secundarias</span>
+            <span class="text-camden-darkgreen transition group-open:rotate-180">▾</span>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-camden-beige text-sm text-camden-charcoal/80 leading-relaxed">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nisi ut aliquip ex ea commodo consequat duis aute irure.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section id="team" class="py-24 px-6 bg-[#1F8462]">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-serif text-3xl md:text-4xl text-white mb-16 text-center">Team</h2>
+      
+      <div class="grid md:grid-cols-2 gap-12 lg:gap-16 items-start mb-16">
+        <div class="space-y-4">
+          <div class="bg-white/10 rounded-2xl aspect-[3/4] flex items-center justify-center">
+            <span class="text-white/30 text-4xl font-logo">Foto</span>
+          </div>
+          <p class="text-sm text-white/80 italic">
+            Mónica Beatriz Arias Damiano y María Fiorella Zubiri. Profesoras de Inglés graduadas en ENS en Lenguas Vivas "Sofía E. Broquen Spangenberg"
+          </p>
+        </div>
+        <div class="space-y-6">
+          <h3 class="font-serif text-2xl text-white">¡Hola! Somos Moni y Fiore</h3>
+          <p class="text-lg leading-relaxed text-white/95">
+            Co-founders de Camden Lock. Nuestro rol es coordinar y además idear cada curso articulando las necesidades de los/as alumnos/as, sus perfiles y objetivos.
+          </p>
+          <p class="text-lg leading-relaxed text-white/95">
+            Contamos con experiencia en el dictado de clases individuales y grupales a nivel nacional e internacional. También capacitamos empresas y organismos públicos y trabajamos en instituciones educativas. Siempre diseñando clases a medida.
+          </p>
+          <p class="text-lg leading-relaxed text-white/95">
+            Camden Lock surge de la necesidad de crear un espacio de aprendizaje más allá de lo convencional. Es el resultado de un recorrido que se inicia con una carrera compartida, espacios de trabajo en común y una amistad que nos permitió viajar por el mundo, descubriendo diferentes culturas.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white/10 rounded-2xl p-8 md:p-12 text-center">
+        <p class="text-lg leading-relaxed max-w-3xl mx-auto text-white/95">
+          Camden Lock está pensado como un trabajo en equipo. Todas las teachers están capacitadas y formadas en reconocidas instituciones de formación profesional. Además, cuentan con el valor agregado de la creatividad y calidez que hacen a la identidad de Camden.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 px-6 bg-[#F7ECEB]">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="font-serif text-3xl md:text-4xl text-camden-darkgreen mb-16 text-center">Contact us</h2>
+
+      <!-- Formulario -->
+      <div id="formulario" class="mb-16 p-8 rounded-2xl bg-camden-cream border border-camden-beige shadow-sm">
+        <form class="space-y-6" action="#" method="POST">
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <label for="nombre" class="block text-sm font-medium text-camden-darkgreen mb-2">Nombre y apellido</label>
+              <input type="text" id="nombre" name="nombre" required
+                class="w-full px-4 py-3 rounded-lg border border-camden-beige bg-white text-camden-charcoal placeholder-camden-charcoal/50 focus:outline-none focus:ring-2 focus:ring-camden-darkgreen focus:border-transparent transition">
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-camden-darkgreen mb-2">Correo electrónico</label>
+              <input type="email" id="email" name="email" required
+                class="w-full px-4 py-3 rounded-lg border border-camden-beige bg-white text-camden-charcoal placeholder-camden-charcoal/50 focus:outline-none focus:ring-2 focus:ring-camden-darkgreen focus:border-transparent transition">
+            </div>
+          </div>
+          <div>
+            <label for="celular" class="block text-sm font-medium text-camden-darkgreen mb-2">Celular</label>
+            <input type="tel" id="celular" name="celular"
+              class="w-full px-4 py-3 rounded-lg border border-camden-beige bg-white text-camden-charcoal placeholder-camden-charcoal/50 focus:outline-none focus:ring-2 focus:ring-camden-darkgreen focus:border-transparent transition">
+          </div>
+          <div>
+            <label for="interes" class="block text-sm font-medium text-camden-darkgreen mb-2">¿Qué te interesa?</label>
+            <select id="interes" name="interes" required
+              class="w-full px-4 py-3 rounded-lg border border-camden-beige bg-white text-camden-charcoal focus:outline-none focus:ring-2 focus:ring-camden-darkgreen focus:border-transparent transition appearance-none bg-[url('data:image/svg+xml;charset=UTF-8,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%231F8462%27 stroke-width=%272%27%3e%3cpath d=%27M6 9l6 6 6-6%27/%3e%3c/svg%3e')] bg-[length:1.5rem] bg-[right_0.5rem_center] bg-no-repeat pr-10">
+              <option value="">Seleccionar curso</option>
+              <option value="general-english">General English (todos los niveles)</option>
+              <option value="english-specific-purpose">English for Specific Purpose</option>
+              <option value="speaking">Speaking / Conversación</option>
+              <option value="examenes">Preparación para Exámenes Internacionales</option>
+              <option value="ingresos">Ingresos a Escuelas Secundarias</option>
+            </select>
+          </div>
+          <div>
+            <label for="mensaje" class="block text-sm font-medium text-camden-darkgreen mb-2">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Comentarios adicionales..."
+              class="w-full px-4 py-3 rounded-lg border border-camden-beige bg-white text-camden-charcoal placeholder-camden-charcoal/50 focus:outline-none focus:ring-2 focus:ring-camden-darkgreen focus:border-transparent transition resize-none"></textarea>
+          </div>
+          <button type="submit" class="w-full sm:w-auto px-8 py-3 bg-camden-green text-white font-medium rounded-lg hover:bg-camden-darkgreen transition">
+            Enviar
+          </button>
+        </form>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <a href="mailto:info@camdenlock.com" class="flex flex-col items-center p-6 rounded-xl bg-camden-cream border border-camden-beige hover:border-camden-darkgreen/40 transition group">
+          <span class="text-4xl mb-3">✉️</span>
+          <span class="font-semibold text-camden-darkgreen group-hover:underline">Mail</span>
+          <span class="text-sm text-camden-charcoal/70 mt-1">info@camdenlock.com</span>
+        </a>
+        <a href="https://wa.me/5491112345678" target="_blank" rel="noopener" class="flex flex-col items-center p-6 rounded-xl bg-camden-cream border border-camden-beige hover:border-camden-darkgreen/40 transition group">
+          <span class="text-4xl mb-3">💬</span>
+          <span class="font-semibold text-camden-darkgreen group-hover:underline">WhatsApp</span>
+          <span class="text-sm text-camden-charcoal/70 mt-1">+54 9 11 1234-5678</span>
+        </a>
+        <div class="sm:col-span-2 lg:col-span-1 flex flex-col items-center p-6 rounded-xl bg-camden-cream border border-camden-beige">
+          <span class="text-4xl mb-3">📱</span>
+          <span class="font-semibold text-camden-darkgreen mb-3">Redes</span>
+          <div class="flex gap-4">
+            <a href="#" class="text-camden-charcoal/70 hover:text-camden-darkgreen transition">IG</a>
+            <a href="#" class="text-camden-charcoal/70 hover:text-camden-darkgreen transition">FB</a>
+            <a href="#" class="text-camden-charcoal/70 hover:text-camden-darkgreen transition">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 px-6 border-t border-camden-beige">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <span class="font-logo font-semibold text-camden-darkgreen">Camden Lock</span>
+      <span class="text-sm text-camden-charcoal/60">© 2025 Camden Lock Online Language Learning</span>
+    </div>
+  </footer>
+</body>
+</html>
